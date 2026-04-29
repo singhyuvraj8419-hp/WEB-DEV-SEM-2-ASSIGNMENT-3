@@ -78,3 +78,4 @@ npm run build
 ## License
 
 This project is created for academic purposes.
+# web-dev-project-student-scoreboard
